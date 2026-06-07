@@ -1,0 +1,15 @@
+cclmoff-env/
+genomes/
+*.fa
+*.fasta
+*.fastq
+*.pt
+*.bin
+*.h5
+*.pickle
+*.zip
+*.7z
+__pycache__/
+.DS_Store
+*.log
+data/09212024_CCLMoff_dataset.csv
